@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panelverse • DC & Marvel Character Atlas</title><link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="app.js"></script></head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="./"><svg width="44" height="38" viewBox="0 0 44 38" fill="#ffcf38"><path d="M1 32 10 6h4L5 32zm7 0L17 6h4l-9 26zM24 6h11Q47 6 41 18q-3 7-14 7h-2l-2 7h-8zm5 7-2 6h4q4 0 4-6z"/></svg>PANEL<b>VERSE</b></a>
+<nav><button id="favorites"><i data-icon="star"></i><span>Favorites</span> <b id="total">0</b></button><button id="compare"><i data-icon="compare"></i><span>Compare</span></button><button id="about" aria-label="About and sources"><i data-icon="info"></i></button></nav></div></header>
+<section class="banner"><div class="wrap"><div class="kicker">DC &amp; MARVEL COMICS</div><h1>CHARACTER <em>ATLAS</em></h1><p>Explore 100 heroes, anti-heroes and villains across comics, film and TV.</p></div></section>
+<main class="wrap">
+<div class="tabs"><button id="directory" class="on"><i data-icon="table"></i>Directory</button><button id="timeline"><i data-icon="line"></i>Timeline</button><span id="count" aria-live="polite"></span></div>
+<div class="filters"><label class="search"><i data-icon="search"></i><input id="query" type="search" placeholder="Search characters, aliases, actors..." aria-label="Search characters, aliases, actors"></label>
+<select id="pub" aria-label="Publisher"><option value="">All publishers</option><option>DC</option><option>Marvel</option></select>
+<select id="role" aria-label="Alignment"><option value="">All alignments</option><option>Hero</option><option>Anti-hero</option><option>Villain</option></select>
+<select id="decade" aria-label="Debut decade"><option value="">All decades</option></select>
+<button id="more"><i data-icon="filters"></i>Filters</button>
+<button id="reset" hidden>Reset</button></div>
+<div id="extra" class="filters" hidden><select id="city" aria-label="Base"><option value="">All locations</option></select><select id="power" aria-label="Power"><option value="">All powers</option></select><select id="team" aria-label="Team"><option value="">All affiliations</option></select></div>
+<div id="results"></div>
+<footer>Panelverse · An independent fan archive <button id="sources">Sources &amp; methodology ↗</button></footer>
+</main><dialog id="dialog"></dialog></body></html>
